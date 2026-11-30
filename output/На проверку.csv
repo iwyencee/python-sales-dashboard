@@ -1,0 +1,5 @@
+﻿Файл;Строка файла;Причина;Исходные данные
+orders.csv;362;Скидка превышает стоимость заказа;"{""order_id"": ""ERR-01"", ""date"": ""2026-10-05"", ""category"": ""Дом"", ""channel"": ""Сайт"", ""quantity"": ""1"", ""unit_price"": ""490"", ""discount"": ""500"", ""status"": ""delivered""}"
+orders.csv;363;status: допустимы delivered, cancelled, returned;"{""order_id"": ""ERR-02"", ""date"": ""2026-10-07"", ""category"": ""Дом"", ""channel"": ""Сайт"", ""quantity"": ""1"", ""unit_price"": ""490"", ""discount"": ""0"", ""status"": ""unknown""}"
+orders.csv;364;"Здесь одна строка = один заказ; повтор order_id исключён";"{""order_id"": ""ERR-03"", ""date"": ""2026-10-08"", ""category"": ""Дом"", ""channel"": ""Сайт"", ""quantity"": ""1"", ""unit_price"": ""490"", ""discount"": ""0"", ""status"": ""delivered""}"
+orders.csv;365;"Здесь одна строка = один заказ; повтор order_id исключён";"{""order_id"": ""ERR-03"", ""date"": ""2026-10-08"", ""category"": ""Дом"", ""channel"": ""Сайт"", ""quantity"": ""1"", ""unit_price"": ""590"", ""discount"": ""0"", ""status"": ""delivered""}"
